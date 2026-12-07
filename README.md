@@ -25,12 +25,27 @@
 
 ## Скриншоты выполнения
 
-- Статус Minikube и узла кластера:
-- Образы в Minikube (`flask:v1`, `redis:alpine`):
-- Поды и сервисы в кластере:
-- Ответы приложения, счётчик Redis и балансировка:
-- Обновление до `flask:v2` (`RollingUpdate`):
-- Структура каталогов проекта:
+- **Статус Minikube и узла кластера:**
+ ![project files](screenshots/01-minikube-status.png)
+
+
+- **Образы в Minikube (`flask:v1`, `redis:alpine`):**
+ ![project files](screenshots/02-minikube-images.png)
+
+  
+- **Поды и сервисы в кластере:**
+ ![project files](screenshots/03-pods-services.png)
+
+- **Ответы приложения, счётчик Redis и балансировка:**
+ ![project files](screenshots/04-app-response.png)
+
+- **Обновление до `flask:v2` (`RollingUpdate`):**
+ ![project files](screenshots/05-rolling-update.png)
+
+- **Структура каталогов проекта:**
+ ![project files](screenshots/06-dir-git.png)
+
+---
 
 ## Вывод
 
